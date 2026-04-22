@@ -69,7 +69,7 @@ export default function DevOpsCoursePage() {
               { label: "Days Completed", value: `${daysCompleted}/7`, color: "text-emerald-400" },
               { label: "Tasks Done", value: `${doneTasks}/${totalTasks}`, color: "text-cyan-400" },
               { label: "Overall Progress", value: `${overallProgress}%`, color: "text-purple-400" },
-              { label: "Time Estimate", value: "~7 days", color: "text-amber-400" },
+             { label: "Time Estimate", value: "~7 days", color: "text-amber-400" },
             ].map((stat, i) => (
               <div key={i} className="p-4 rounded-xl bg-white/5 border border-white/5 text-center">
                 <div className={`text-xl md:text-2xl font-bold font-mono ${stat.color}`}>
